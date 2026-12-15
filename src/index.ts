@@ -1,16 +1,29 @@
 import * as fs from "fs";
 
 const REGION = (process.env.REGION || "GLOBAL").toUpperCase();
+const SELECTED_CATEGORY = (process.env.CATEGORY || "ALL").trim();
 const CUSTOM_TOPICS = (process.env.CUSTOM_TOPICS || "").trim();
 const API_KEY = process.env.GEMINI_API;
 
-function loadNiches(): Record<string, string[]> {
+interface CategoryEntry {
+  id?: string;
+  topics: string[];
+}
+
+function loadCategories(): Record<string, CategoryEntry> {
   if (CUSTOM_TOPICS) {
     return {
-      "Custom Search": CUSTOM_TOPICS.split(",").map((t) => t.trim()).filter(Boolean),
+      "Custom Search": {
+        topics: CUSTOM_TOPICS.split(",").map((t) => t.trim()).filter(Boolean),
+      },
     };
   }
-  return JSON.parse(fs.readFileSync("niches.json", "utf8"));
+
+  const all: Record<string, CategoryEntry> = JSON.parse(fs.readFileSync("niches.json", "utf8"));
+  if (SELECTED_CATEGORY && SELECTED_CATEGORY !== "ALL" && all[SELECTED_CATEGORY]) {
+    return { [SELECTED_CATEGORY]: all[SELECTED_CATEGORY] };
+  }
+  return all;
 }
 
 async function fetchSuggestions(query: string): Promise<string[]> {
@@ -21,7 +34,7 @@ async function fetchSuggestions(query: string): Promise<string[]> {
   return data[1] || [];
 }
 
-async function findOutliers(keyword: string) {
+async function findOutliers(keyword: string, categoryId?: string) {
   if (!API_KEY) {
     console.log("No GEMINI_API key found—skipping outlier check.");
     return [];
@@ -29,7 +42,8 @@ async function findOutliers(keyword: string) {
 
   const base = "https://www.googleapis.com/youtube/v3";
   const regionParam = REGION !== "GLOBAL" ? "&regionCode=" + REGION : "";
-  const searchUrl = base + "/search?part=snippet&type=video&maxResults=15" + regionParam + "&q=" + encodeURIComponent(keyword) + "&key=" + API_KEY;
+  const catParam = categoryId ? "&videoCategoryId=" + categoryId : "";
+  const searchUrl = base + "/search?part=snippet&type=video&maxResults=15" + regionParam + catParam + "&q=" + encodeURIComponent(keyword) + "&key=" + API_KEY;
   const searchRes = await fetch(searchUrl).then((r) => r.json());
   if (!searchRes.items) return [];
 
@@ -67,22 +81,23 @@ async function findOutliers(keyword: string) {
 }
 
 async function run() {
-  const niches = loadNiches();
+  const categories = loadCategories();
   const output: Record<string, any> = {
     region: REGION,
+    selectedCategory: SELECTED_CATEGORY,
     updatedAt: new Date().toISOString(),
-    niches: {},
+    categories: {},
   };
 
-  for (const [nicheName, topics] of Object.entries(niches)) {
-    output.niches[nicheName] = {};
-    for (const topic of topics) {
-      console.log("[" + REGION + " | " + nicheName + "] Checking " + topic + "...");
+  for (const [catName, config] of Object.entries(categories)) {
+    output.categories[catName] = {};
+    for (const topic of config.topics) {
+      console.log("[" + REGION + " | " + catName + "] Checking " + topic + "...");
       const suggestions = await fetchSuggestions(topic);
       const topQuery = suggestions[0] || topic;
-      const outliers = await findOutliers(topQuery);
+      const outliers = await findOutliers(topQuery, config.id);
 
-      output.niches[nicheName][topic] = {
+      output.categories[catName][topic] = {
         searchSuggestions: suggestions,
         topQueryChecked: topQuery,
         outlierVideos: outliers,
@@ -93,7 +108,7 @@ async function run() {
 
   fs.mkdirSync("data", { recursive: true });
   fs.writeFileSync("data/results.json", JSON.stringify(output, null, 2));
-  console.log("Done! Saved " + REGION + " niche results to data/results.json");
+  console.log("Done! Saved results to data/results.json");
 }
 
 run();

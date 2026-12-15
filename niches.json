@@ -1,14 +1,92 @@
 {
-  "Music & Beats": [
-    "afrobeats type beat",
-    "amapiano type beat"
-  ],
-  "Animation & Design": [
-    "video animation",
-    "2d animation tutorial"
-  ],
-  "AI & Tech": [
-    "ai tools",
-    "ai video generator"
-  ]
+  "Autos & Vehicles": {
+    "id": "2",
+    "topics": [
+      "car review"
+    ]
+  },
+  "Comedy": {
+    "id": "23",
+    "topics": [
+      "funny skits"
+    ]
+  },
+  "Education": {
+    "id": "27",
+    "topics": [
+      "how to learn"
+    ]
+  },
+  "Entertainment": {
+    "id": "24",
+    "topics": [
+      "celebrity news"
+    ]
+  },
+  "Film & Animation": {
+    "id": "1",
+    "topics": [
+      "video animation"
+    ]
+  },
+  "Gaming": {
+    "id": "20",
+    "topics": [
+      "gameplay walkthrough"
+    ]
+  },
+  "Howto & Style": {
+    "id": "26",
+    "topics": [
+      "diy tutorial"
+    ]
+  },
+  "Music": {
+    "id": "10",
+    "topics": [
+      "afrobeats type beat"
+    ]
+  },
+  "News & Politics": {
+    "id": "25",
+    "topics": [
+      "breaking news today"
+    ]
+  },
+  "Nonprofits & Activism": {
+    "id": "29",
+    "topics": [
+      "charity documentary"
+    ]
+  },
+  "People & Blogs": {
+    "id": "22",
+    "topics": [
+      "day in my life vlog"
+    ]
+  },
+  "Pets & Animals": {
+    "id": "15",
+    "topics": [
+      "cute dogs and cats"
+    ]
+  },
+  "Science & Technology": {
+    "id": "28",
+    "topics": [
+      "ai tools"
+    ]
+  },
+  "Sports": {
+    "id": "17",
+    "topics": [
+      "football highlights"
+    ]
+  },
+  "Travel & Events": {
+    "id": "19",
+    "topics": [
+      "travel vlog"
+    ]
+  }
 }

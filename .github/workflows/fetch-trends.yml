@@ -19,8 +19,30 @@ on:
           - GH
           - ZA
           - IN
+      category:
+        description: "YouTube Category (ALL or pick one)"
+        required: true
+        default: "ALL"
+        type: choice
+        options:
+          - ALL
+          - Autos & Vehicles
+          - Comedy
+          - Education
+          - Entertainment
+          - Film & Animation
+          - Gaming
+          - Howto & Style
+          - Music
+          - News & Politics
+          - Nonprofits & Activism
+          - People & Blogs
+          - Pets & Animals
+          - Science & Technology
+          - Sports
+          - Travel & Events
       custom_topics:
-        description: "Optional: Comma-separated custom topics (leave blank to run niches.json)"
+        description: "Optional: Comma-separated custom topics (overrides category)"
         required: false
         default: ""
         type: string
@@ -45,11 +67,12 @@ jobs:
         env:
           GEMINI_API: ${{ secrets.GEMINI_API }}
           REGION: ${{ inputs.region || 'GLOBAL' }}
+          CATEGORY: ${{ inputs.category || 'ALL' }}
           CUSTOM_TOPICS: ${{ inputs.custom_topics || '' }}
       - name: Commit updated trends
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@https://github.com"
           git add data/results.json
-          git commit -m "chore: update youtube niche data (${{ inputs.region || 'GLOBAL' }})" || exit 0
+          git commit -m "chore: update youtube trends (${{ inputs.region || 'GLOBAL' }} - ${{ inputs.category || 'ALL' }})" || exit 0
           git push
