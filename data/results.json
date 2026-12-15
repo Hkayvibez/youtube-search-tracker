@@ -1,148 +1,40 @@
 {
   "region": "GLOBAL",
-  "updatedAt": "2026-12-15T22:12:41.204Z",
-  "topics": {
-    "afrobeats type beat": {
-      "searchSuggestions": [
-        "afrobeats type beat",
-        "afrobeats type beat 2026",
-        "afrobeats type beat free for profit",
-        "afrobeats type beat 2025",
-        "afrobeats type beat dancehall",
-        "afrobeats type beat free",
-        "afrobeats type beat rnb",
-        "afrobeats type beat rema",
-        "afrobeats type beat fast",
-        "afrobeats type beat with hook"
-      ],
-      "topQueryChecked": "afrobeats type beat",
-      "outlierVideos": [
-        {
-          "title": "[FREE] Rema x Afro Rnb x Dancehall Type Beat ~ \"Love In Motion\"",
-          "url": "https://www.youtube.com/watch?v=zYaG_w57onU",
-          "views": 74957,
-          "subscribers": 1050,
-          "outlierScore": "71.4x"
-        },
-        {
-          "title": "[FREE] Rema x Afro Rnb Type Beat ~ Her Name",
-          "url": "https://www.youtube.com/watch?v=BZmtlCzr-Ek",
-          "views": 1194836,
-          "subscribers": 21400,
-          "outlierScore": "55.8x"
-        },
-        {
-          "title": "Afrobeat Type Beat 2026 - \"HEAD FIRST\" | Afrobeat Instrumental",
-          "url": "https://www.youtube.com/watch?v=g07oJJdALAg",
-          "views": 2624295,
-          "subscribers": 156000,
-          "outlierScore": "16.8x"
-        },
-        {
-          "title": "Afrobeat Instrumental 2026 x Burna Boy ft Omahlay Type Beat \"MY PAIN\" Emotional Afrobeat Type Beat",
-          "url": "https://www.youtube.com/watch?v=uqmv1dWpPv4",
-          "views": 294167,
-          "subscribers": 23300,
-          "outlierScore": "12.6x"
-        },
-        {
-          "title": "(FREE) Afrobeat Type Beat 2025 - \"Flow\"",
-          "url": "https://www.youtube.com/watch?v=wDboRtQHwfo",
-          "views": 1083496,
-          "subscribers": 254000,
-          "outlierScore": "4.3x"
-        },
-        {
-          "title": "Afrobeat Instrumental 2026 x Burna Boy ft Omahlay Type Beat \"ONE DAY\" Emotional Afrobeat Type Beat",
-          "url": "https://www.youtube.com/watch?v=jIX4zO6jcow",
-          "views": 96623,
-          "subscribers": 23300,
-          "outlierScore": "4.1x"
-        }
-      ]
-    },
-    "video animation": {
-      "searchSuggestions": [
-        "video animation",
-        "video animation tutorial",
-        "video animation effects",
-        "video animation with claude",
-        "video animation ideas",
-        "video animation software",
-        "video animation canva",
-        "video animation with claude code",
-        "video animation ai",
-        "video animation capcut"
-      ],
-      "topQueryChecked": "video animation",
-      "outlierVideos": [
-        {
-          "title": "A Cozy Afternoon | Making Instant Noodles | Ghibli-Style Cooking Animation 🍜🌿 #ghibli #shorts",
-          "url": "https://www.youtube.com/watch?v=_C6PtzdyfqA",
-          "views": 548811,
-          "subscribers": 2210,
-          "outlierScore": "248.3x"
-        },
-        {
-          "title": "Chinese Military Dance x Rumi | Kpop Demon Hunters Animation. #kpdh #kpopdemonhunters #animation",
-          "url": "https://www.youtube.com/watch?v=HnAOITKvqEQ",
-          "views": 16098662,
-          "subscribers": 617000,
-          "outlierScore": "26.1x"
-        },
-        {
-          "title": "How to Create Stickman Animation with AI 100% FREE",
-          "url": "https://www.youtube.com/watch?v=H8FAaKeCguA",
-          "views": 690570,
-          "subscribers": 106000,
-          "outlierScore": "6.5x"
-        },
-        {
-          "title": "Wheels On The Tractor Go Round And Round | Learn Vehicles with Monkey Family | Kids Songs",
-          "url": "https://www.youtube.com/watch?v=hH2m52lp1qs",
-          "views": 3127953,
-          "subscribers": 497000,
-          "outlierScore": "6.3x"
-        },
-        {
-          "title": "I Made VIRAL 3D Animation Videos Using ONLY Claude AI (FREE Plugin)",
-          "url": "https://www.youtube.com/watch?v=Gu9lO8oqGYU",
-          "views": 352684,
-          "subscribers": 79700,
-          "outlierScore": "4.4x"
-        }
-      ]
-    },
-    "ai tools": {
-      "searchSuggestions": [
-        "ai tools",
-        "ai tools for business",
-        "ai tools 2026",
-        "ai tools tutorial",
-        "ai tools to make money",
-        "ai tools for content creation",
-        "ai tools for students",
-        "ai tools for beginners",
-        "ai tools for content creators",
-        "ai tools for small business"
-      ],
-      "topQueryChecked": "ai tools",
-      "outlierVideos": [
-        {
-          "title": "Ranking AI study tools in 2026 📚 #study #school #college #student",
-          "url": "https://www.youtube.com/watch?v=5IBWMVDZWh0",
-          "views": 93286,
-          "subscribers": 576,
-          "outlierScore": "162x"
-        },
-        {
-          "title": "4 FREE Open Source AI Tools That Replace Your Paid AI Stack (No Coding)",
-          "url": "https://www.youtube.com/watch?v=pAov09lgq3Y",
-          "views": 248056,
-          "subscribers": 45300,
-          "outlierScore": "5.5x"
-        }
-      ]
+  "selectedCategory": "Sports",
+  "updatedAt": "2026-12-15T22:20:55.922Z",
+  "categories": {
+    "Sports": {
+      "football highlights": {
+        "searchSuggestions": [
+          "football highlights",
+          "football highlights today",
+          "football highlights nfl",
+          "football highlights with music",
+          "football highlights college",
+          "football highlights 2026",
+          "football highlights high school",
+          "football highlights hits",
+          "football highlights premier league",
+          "football highlights yesterday"
+        ],
+        "topQueryChecked": "football highlights",
+        "outlierVideos": [
+          {
+            "title": "Barcelona 2-1 Man City | Extended Highlights & All Goals | UEFA Champions League 2026/27",
+            "url": "https://www.youtube.com/watch?v=eOP9aIb0gRk",
+            "views": 724156,
+            "subscribers": 1960,
+            "outlierScore": "369.5x"
+          },
+          {
+            "title": "NFL Best Catches of the 2026 Season at Midseason",
+            "url": "https://www.youtube.com/watch?v=SN00JRbeOkU",
+            "views": 445297,
+            "subscribers": 17500,
+            "outlierScore": "25.4x"
+          }
+        ]
+      }
     }
   }
 }
