@@ -1,8 +1,17 @@
 import * as fs from "fs";
 
-const SEED_TOPICS = ["afrobeats type beat", "video animation", "ai tools"];
 const REGION = (process.env.REGION || "GLOBAL").toUpperCase();
+const CUSTOM_TOPICS = (process.env.CUSTOM_TOPICS || "").trim();
 const API_KEY = process.env.GEMINI_API;
+
+function loadNiches(): Record<string, string[]> {
+  if (CUSTOM_TOPICS) {
+    return {
+      "Custom Search": CUSTOM_TOPICS.split(",").map((t) => t.trim()).filter(Boolean),
+    };
+  }
+  return JSON.parse(fs.readFileSync("niches.json", "utf8"));
+}
 
 async function fetchSuggestions(query: string): Promise<string[]> {
   const regionParam = REGION !== "GLOBAL" ? "&gl=" + REGION : "";
@@ -58,29 +67,33 @@ async function findOutliers(keyword: string) {
 }
 
 async function run() {
+  const niches = loadNiches();
   const output: Record<string, any> = {
     region: REGION,
     updatedAt: new Date().toISOString(),
-    topics: {},
+    niches: {},
   };
 
-  for (const topic of SEED_TOPICS) {
-    console.log("[" + REGION + "] Checking " + topic + "...");
-    const suggestions = await fetchSuggestions(topic);
-    const topQuery = suggestions[0] || topic;
-    const outliers = await findOutliers(topQuery);
+  for (const [nicheName, topics] of Object.entries(niches)) {
+    output.niches[nicheName] = {};
+    for (const topic of topics) {
+      console.log("[" + REGION + " | " + nicheName + "] Checking " + topic + "...");
+      const suggestions = await fetchSuggestions(topic);
+      const topQuery = suggestions[0] || topic;
+      const outliers = await findOutliers(topQuery);
 
-    output.topics[topic] = {
-      searchSuggestions: suggestions,
-      topQueryChecked: topQuery,
-      outlierVideos: outliers,
-    };
-    await new Promise((r) => setTimeout(r, 400));
+      output.niches[nicheName][topic] = {
+        searchSuggestions: suggestions,
+        topQueryChecked: topQuery,
+        outlierVideos: outliers,
+      };
+      await new Promise((r) => setTimeout(r, 400));
+    }
   }
 
   fs.mkdirSync("data", { recursive: true });
   fs.writeFileSync("data/results.json", JSON.stringify(output, null, 2));
-  console.log("Done! Saved " + REGION + " results to data/results.json");
+  console.log("Done! Saved " + REGION + " niche results to data/results.json");
 }
 
 run();

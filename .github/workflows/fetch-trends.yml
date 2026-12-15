@@ -19,6 +19,11 @@ on:
           - GH
           - ZA
           - IN
+      custom_topics:
+        description: "Optional: Comma-separated custom topics (leave blank to run niches.json)"
+        required: false
+        default: ""
+        type: string
 
 concurrency:
   group: youtube-trends
@@ -40,10 +45,11 @@ jobs:
         env:
           GEMINI_API: ${{ secrets.GEMINI_API }}
           REGION: ${{ inputs.region || 'GLOBAL' }}
+          CUSTOM_TOPICS: ${{ inputs.custom_topics || '' }}
       - name: Commit updated trends
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@https://github.com"
           git add data/results.json
-          git commit -m "chore: update youtube search data (${{ inputs.region || 'GLOBAL' }})" || exit 0
+          git commit -m "chore: update youtube niche data (${{ inputs.region || 'GLOBAL' }})" || exit 0
           git push
