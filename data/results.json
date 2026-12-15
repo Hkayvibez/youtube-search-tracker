@@ -1,37 +1,37 @@
 {
   "region": "GLOBAL",
   "selectedCategory": "Sports",
-  "updatedAt": "2026-12-15T22:20:55.922Z",
+  "updatedAt": "2026-12-15T22:23:55.649Z",
   "categories": {
-    "Sports": {
-      "football highlights": {
+    "Custom Search": {
+      "documentry": {
         "searchSuggestions": [
-          "football highlights",
-          "football highlights today",
-          "football highlights nfl",
-          "football highlights with music",
-          "football highlights college",
-          "football highlights 2026",
-          "football highlights high school",
-          "football highlights hits",
-          "football highlights premier league",
-          "football highlights yesterday"
+          "documentary",
+          "documentary history",
+          "documentary for sleep",
+          "documentary crime",
+          "documentary now",
+          "documentary 2026",
+          "documentary music",
+          "documentary lucci",
+          "documentary no ads",
+          "documentaries"
         ],
-        "topQueryChecked": "football highlights",
+        "topQueryChecked": "documentary",
         "outlierVideos": [
           {
-            "title": "Barcelona 2-1 Man City | Extended Highlights & All Goals | UEFA Champions League 2026/27",
-            "url": "https://www.youtube.com/watch?v=eOP9aIb0gRk",
-            "views": 724156,
-            "subscribers": 1960,
-            "outlierScore": "369.5x"
+            "title": "Inside the World’s Most Shocking Catastrophes (4K Documentary)",
+            "url": "https://www.youtube.com/watch?v=SG0zIsTtJ7I",
+            "views": 1002464,
+            "subscribers": 50100,
+            "outlierScore": "20x"
           },
           {
-            "title": "NFL Best Catches of the 2026 Season at Midseason",
-            "url": "https://www.youtube.com/watch?v=SN00JRbeOkU",
-            "views": 445297,
-            "subscribers": 17500,
-            "outlierScore": "25.4x"
+            "title": "The Real History of Africa They Never Taught You | Full Documentary | Africa's Great Civilizations",
+            "url": "https://www.youtube.com/watch?v=2XS7s9S6q8Q",
+            "views": 3386123,
+            "subscribers": 462000,
+            "outlierScore": "7.3x"
           }
         ]
       }
