@@ -1,11 +1,12 @@
 import * as fs from "fs";
 
 const SEED_TOPICS = ["afrobeats type beat", "video animation", "ai tools"];
-const REGION = "NG";
+const REGION = (process.env.REGION || "GLOBAL").toUpperCase();
 const API_KEY = process.env.GEMINI_API;
 
 async function fetchSuggestions(query: string): Promise<string[]> {
-  const url = "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&gl=" + REGION + "&q=" + encodeURIComponent(query);
+  const regionParam = REGION !== "GLOBAL" ? "&gl=" + REGION : "";
+  const url = "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt" + regionParam + "&q=" + encodeURIComponent(query);
   const res = await fetch(url);
   const data = await res.json();
   return data[1] || [];
@@ -18,7 +19,8 @@ async function findOutliers(keyword: string) {
   }
 
   const base = "https://www.googleapis.com/youtube/v3";
-  const searchUrl = base + "/search?part=snippet&type=video&maxResults=15&q=" + encodeURIComponent(keyword) + "&key=" + API_KEY;
+  const regionParam = REGION !== "GLOBAL" ? "&regionCode=" + REGION : "";
+  const searchUrl = base + "/search?part=snippet&type=video&maxResults=15" + regionParam + "&q=" + encodeURIComponent(keyword) + "&key=" + API_KEY;
   const searchRes = await fetch(searchUrl).then((r) => r.json());
   if (!searchRes.items) return [];
 
@@ -56,15 +58,19 @@ async function findOutliers(keyword: string) {
 }
 
 async function run() {
-  const output: Record<string, any> = {};
+  const output: Record<string, any> = {
+    region: REGION,
+    updatedAt: new Date().toISOString(),
+    topics: {},
+  };
 
   for (const topic of SEED_TOPICS) {
-    console.log("Checking " + topic + "...");
+    console.log("[" + REGION + "] Checking " + topic + "...");
     const suggestions = await fetchSuggestions(topic);
     const topQuery = suggestions[0] || topic;
     const outliers = await findOutliers(topQuery);
 
-    output[topic] = {
+    output.topics[topic] = {
       searchSuggestions: suggestions,
       topQueryChecked: topQuery,
       outlierVideos: outliers,
@@ -74,7 +80,7 @@ async function run() {
 
   fs.mkdirSync("data", { recursive: true });
   fs.writeFileSync("data/results.json", JSON.stringify(output, null, 2));
-  console.log("Done! Saved to data/results.json");
+  console.log("Done! Saved " + REGION + " results to data/results.json");
 }
 
 run();

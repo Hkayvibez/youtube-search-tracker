@@ -4,6 +4,21 @@ on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+    inputs:
+      region:
+        description: "Target region (GLOBAL for Worldwide, or country code)"
+        required: true
+        default: "GLOBAL"
+        type: choice
+        options:
+          - GLOBAL
+          - NG
+          - US
+          - GB
+          - CA
+          - GH
+          - ZA
+          - IN
 
 concurrency:
   group: youtube-trends
@@ -24,10 +39,11 @@ jobs:
       - run: npx tsx src/index.ts
         env:
           GEMINI_API: ${{ secrets.GEMINI_API }}
+          REGION: ${{ inputs.region || 'GLOBAL' }}
       - name: Commit updated trends
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@https://github.com"
           git add data/results.json
-          git commit -m "chore: update youtube search and outlier data" || exit 0
+          git commit -m "chore: update youtube search data (${{ inputs.region || 'GLOBAL' }})" || exit 0
           git push
