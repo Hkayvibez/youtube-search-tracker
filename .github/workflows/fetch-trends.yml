@@ -1,0 +1,29 @@
+name: Update YouTube Search Trends
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm install
+      - run: npx tsx src/index.ts
+        env:
+          GEMINI_API: ${{ secrets.GEMINI_API }}
+      - name: Commit updated trends
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add data/results.json
+          git commit -m "chore: update youtube search and outlier data" || exit 0
+          git push
