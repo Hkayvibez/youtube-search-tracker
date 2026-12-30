@@ -1,13 +1,13 @@
 {
   "region": "GLOBAL",
   "selectedCategory": "ALL",
-  "updatedAt": "2026-12-29T05:39:40.604Z",
+  "updatedAt": "2026-12-30T04:40:14.541Z",
   "categories": {
     "Autos & Vehicles": {
       "car review": {
         "searchSuggestions": [
           "car review",
-          "car reviews and test drives",
+          "car review test drive",
           "car review guy",
           "car reviews 2026",
           "car review channel",
@@ -22,9 +22,16 @@
           {
             "title": "The updated Toyota Camry is PHENOMENAL! 🫨",
             "url": "https://www.youtube.com/watch?v=yefE_EuZ6is",
-            "views": 14387007,
+            "views": 14391227,
             "subscribers": 3910000,
             "outlierScore": "3.7x"
+          },
+          {
+            "title": "Edmunds Top Rated 2027 | The Best Cars, Trucks and SUVs for 2027",
+            "url": "https://www.youtube.com/watch?v=8rFuR2LXif4",
+            "views": 2032783,
+            "subscribers": 655000,
+            "outlierScore": "3.1x"
           }
         ]
       }
@@ -33,7 +40,6 @@
       "funny skits": {
         "searchSuggestions": [
           "funny skits",
-          "funny skits comedy",
           "funny skits to do with friends",
           "funny skits compilation",
           "funny skits for kids",
@@ -41,77 +47,71 @@
           "funny skits to do",
           "funny skits to do with 2 people",
           "funny skits for talent show",
+          "funny skits black people",
           "funny skits about friends"
         ],
         "topQueryChecked": "funny skits",
         "outlierVideos": [
           {
-            "title": "Funniest Sketch Ever?",
-            "url": "https://www.youtube.com/watch?v=AnS3EM7AScM",
-            "views": 1230399,
-            "subscribers": 1760,
-            "outlierScore": "699.1x"
-          },
-          {
             "title": "Try Not to Laugh! EDDIE MORA VS MARK ADAMS Dad VS Son Funny Shorts! P1",
             "url": "https://www.youtube.com/watch?v=2Zb2aO7U6pE",
-            "views": 5654333,
-            "subscribers": 69300,
-            "outlierScore": "81.6x"
+            "views": 5673779,
+            "subscribers": 69600,
+            "outlierScore": "81.5x"
+          },
+          {
+            "title": "the cooking lady #comedy #comedyforever #comedyfilms #bestcomedyskit",
+            "url": "https://www.youtube.com/watch?v=shk2d0nAgRA",
+            "views": 107594,
+            "subscribers": 1950,
+            "outlierScore": "55.2x"
           },
           {
             "title": "Braids Don’t Make You Rapunzel #skits",
             "url": "https://www.youtube.com/watch?v=oQVafL2CyVk",
-            "views": 84653291,
+            "views": 84654466,
             "subscribers": 1680000,
             "outlierScore": "50.4x"
           },
           {
             "title": "never helping him again 🙄 #shorts #comedyskits #skits #funny #funnyskits #hispanic",
             "url": "https://www.youtube.com/watch?v=KKOFusb1x7k",
-            "views": 6370999,
+            "views": 6373599,
             "subscribers": 233000,
-            "outlierScore": "27.3x"
+            "outlierScore": "27.4x"
           },
           {
             "title": "BigLanden07’s FUNNIEST Skits! | [1 Year Special]",
             "url": "https://www.youtube.com/watch?v=cVUTqLPWxLc",
-            "views": 1744251,
+            "views": 1744987,
             "subscribers": 181000,
             "outlierScore": "9.6x"
           },
           {
             "title": "When you have pink eye #comedy #funny #gamer #relatable #skit",
             "url": "https://www.youtube.com/watch?v=mjaNqXqk-6c",
-            "views": 44653999,
+            "views": 44664459,
             "subscribers": 4820000,
             "outlierScore": "9.3x"
           },
           {
             "title": "i guess he doesn’t need help 🙄 #shorts #comedyskits #skits #funny #funnyskits #hispanic",
             "url": "https://www.youtube.com/watch?v=iK1rlF9lWiw",
-            "views": 1648073,
+            "views": 1648565,
             "subscribers": 233000,
             "outlierScore": "7.1x"
           },
           {
-            "title": "Messing with Caillou PT2 #funny #comedy #relatable #humor #skit ￼",
-            "url": "https://www.youtube.com/watch?v=nlKgf_LMPSA",
-            "views": 30273384,
-            "subscribers": 4820000,
-            "outlierScore": "6.3x"
-          },
-          {
-            "title": "Losing your first tooth.🦷 #comedy #skit #funny #thenvsnow",
-            "url": "https://www.youtube.com/watch?v=sGuobE_1LA8",
-            "views": 14285465,
-            "subscribers": 2340000,
-            "outlierScore": "6.1x"
+            "title": "Try Not to Laugh Eddie Mora TIMMY vs JIMMY vs BILLY Funny Sibling War Shorts",
+            "url": "https://www.youtube.com/watch?v=yr7SN8hDzvw",
+            "views": 480571,
+            "subscribers": 69600,
+            "outlierScore": "6.9x"
           },
           {
             "title": "Parents When You Laugh While Your Sick 🤣 #comedy #skit #funny",
             "url": "https://www.youtube.com/watch?v=zZUXvyEw36A",
-            "views": 6118193,
+            "views": 6120314,
             "subscribers": 1230000,
             "outlierScore": "5x"
           }
@@ -122,85 +122,85 @@
       "how to learn": {
         "searchSuggestions": [
           "how to learn spanish",
-          "how to learn guitar",
           "how to learn sign language",
-          "how to learn japanese",
+          "how to learn guitar",
           "how to learn piano",
+          "how to learn japanese",
           "how to learn korean",
           "how to learn",
-          "how to learn to draw",
+          "how to learn how to draw",
           "how to learn french",
-          "how to learn russian"
+          "how to learn chess"
         ],
         "topQueryChecked": "how to learn spanish",
         "outlierVideos": [
           {
             "title": "How I Learned Spanish as a No Sabo Kid",
             "url": "https://www.youtube.com/watch?v=IkGTnjwsTGE",
-            "views": 470569,
+            "views": 471069,
             "subscribers": 3780,
-            "outlierScore": "124.5x"
+            "outlierScore": "124.6x"
           },
           {
             "title": "Learn Spanish in 4 Hours | All the Basics You Need",
             "url": "https://www.youtube.com/watch?v=r_u6Wp0Y6yk",
-            "views": 800944,
-            "subscribers": 22100,
+            "views": 802694,
+            "subscribers": 22200,
             "outlierScore": "36.2x"
           },
           {
             "title": "Lesson 1: The Basics - FREE Complete Spanish Course for Beginners #spanishlessons #duolingo",
             "url": "https://www.youtube.com/watch?v=Jni1jFR3lao",
-            "views": 872808,
-            "subscribers": 66100,
+            "views": 876095,
+            "subscribers": 66300,
             "outlierScore": "13.2x"
           },
           {
             "title": "Learn Spanish in 10 Minutes - ALL the Basics You Need",
             "url": "https://www.youtube.com/watch?v=t7-nb1wlnyA",
-            "views": 15712129,
+            "views": 15712981,
             "subscribers": 1190000,
             "outlierScore": "13.2x"
           },
           {
-            "title": "the ultimate spanish learning guide (resources + tips)",
-            "url": "https://www.youtube.com/watch?v=mi7oRyDhBF0",
-            "views": 2585614,
-            "subscribers": 418000,
-            "outlierScore": "6.2x"
+            "title": "How I Became Fluent In Spanish On My Own (Without Living Abroad)",
+            "url": "https://www.youtube.com/watch?v=rZI-27nptI0",
+            "views": 371300,
+            "subscribers": 71300,
+            "outlierScore": "5.2x"
           },
           {
             "title": "Lesson 1: Spanish Pronunciation & Basic Translation",
             "url": "https://www.youtube.com/watch?v=8Ozf-mSpMFk",
-            "views": 1564728,
+            "views": 1566272,
             "subscribers": 358000,
             "outlierScore": "4.4x"
           },
           {
             "title": "Spanish For Beginners in 10 Minutes (ALL THE BASICS YOU NEED!!)",
             "url": "https://www.youtube.com/watch?v=2SIdIAMzHH0",
-            "views": 1511813,
+            "views": 1512547,
             "subscribers": 359000,
             "outlierScore": "4.2x"
           },
           {
             "title": "Learn Spanish in 2025: A Realistic Blueprint",
             "url": "https://www.youtube.com/watch?v=T4sIZhCUweE",
-            "views": 253022,
-            "subscribers": 67200,
+            "views": 253372,
+            "subscribers": 67300,
             "outlierScore": "3.8x"
           },
           {
             "title": "How I Became Fluent in Spanish in Under a Year",
             "url": "https://www.youtube.com/watch?v=hhDrknsPkGk",
-            "views": 67941,
+            "views": 68039,
             "subscribers": 17700,
             "outlierScore": "3.8x"
           },
           {
             "title": "Learn Spanish in 35 minutes: The 100+ everyday Spanish sentences you need to know!",
             "url": "https://www.youtube.com/watch?v=6_5FnCLLYoA",
-            "views": 5605429,
+            "views": 5611562,
             "subscribers": 1690000,
             "outlierScore": "3.3x"
           }
@@ -214,28 +214,56 @@
           "celebrity news today",
           "celebrity news and gossip",
           "celebrity news updates",
-          "celebrity news channel",
+          "celebrity news and entertainment gossip",
           "celebrity news family guy",
+          "celebrity news channel",
           "celebrity news today 2026",
           "celebrity news trends",
-          "celebrity news 2026",
-          "celebrity news addict"
+          "celebrity news 2026"
         ],
         "topQueryChecked": "celebrity news",
         "outlierVideos": [
           {
-            "title": "Why EVERYONE is talking about THIS celebrity right now",
-            "url": "https://www.youtube.com/watch?v=sdXZ3fXyylk",
-            "views": 1029124,
-            "subscribers": 1530,
-            "outlierScore": "672.6x"
+            "title": "Keith Urban Just Admitted the Truth About Nicole Kidman #celebrity #news #keithurban",
+            "url": "https://www.youtube.com/watch?v=DiBFCJVW63Q",
+            "views": 1339529,
+            "subscribers": 748,
+            "outlierScore": "1790.8x"
           },
           {
-            "title": "Angelina Jolie Six Children Living Very Different Lives!",
-            "url": "https://www.youtube.com/watch?v=FdaBSWtcsFg",
-            "views": 58241,
-            "subscribers": 1270,
-            "outlierScore": "45.9x"
+            "title": "Why EVERYONE is talking about THIS celebrity right now",
+            "url": "https://www.youtube.com/watch?v=sdXZ3fXyylk",
+            "views": 1058399,
+            "subscribers": 1670,
+            "outlierScore": "633.8x"
+          },
+          {
+            "title": "Justin Timberlake's Marriage To Jessica Biel EXPOSED By Megyn Kelly",
+            "url": "https://www.youtube.com/watch?v=8U4qwvoF2i0",
+            "views": 387580,
+            "subscribers": 1550,
+            "outlierScore": "250.1x"
+          },
+          {
+            "title": "Jaleel White Untold Story  #celebritynews #entertainmentnews #celebrityupdates",
+            "url": "https://www.youtube.com/watch?v=9z7e3KMt0K0",
+            "views": 134268,
+            "subscribers": 9530,
+            "outlierScore": "14.1x"
+          },
+          {
+            "title": "Pregnant at 45? Kate Hudson’s 3 Kids & Their Dads Explained!#celebritynews #hollywood #entertainment",
+            "url": "https://www.youtube.com/watch?v=zT4gKSzpYyU",
+            "views": 18563,
+            "subscribers": 1660,
+            "outlierScore": "11.2x"
+          },
+          {
+            "title": "Jason Momoa & Lisa Bonet Reunite at Dune 3 Premiere! #entertainment #celebritynews",
+            "url": "https://www.youtube.com/watch?v=E60BkHh47Qc",
+            "views": 89625,
+            "subscribers": 16200,
+            "outlierScore": "5.5x"
           }
         ]
       }
@@ -247,9 +275,9 @@
           "video animation tutorial",
           "video animation effects",
           "video animation with claude",
-          "video animation canva",
           "video animation ideas",
           "video animation software",
+          "video animation canva",
           "video animation with claude code",
           "video animation capcut",
           "video animation ai"
@@ -259,51 +287,44 @@
           {
             "title": "Rexy and the Volcano - Funny Dinosaur Cartoon for Families",
             "url": "https://www.youtube.com/watch?v=-GfNEDs3ERw",
-            "views": 223931161,
+            "views": 223942650,
             "subscribers": 976000,
             "outlierScore": "229.4x"
           },
           {
-            "title": "Chinese Military Dance x Rumi | Kpop Demon Hunters Animation. #kpdh #kpopdemonhunters #animation",
-            "url": "https://www.youtube.com/watch?v=HnAOITKvqEQ",
-            "views": 17179029,
-            "subscribers": 621000,
-            "outlierScore": "27.7x"
-          },
-          {
             "title": "MINUSCULE Clip - \"Racing Bugs\" (2012)",
             "url": "https://www.youtube.com/watch?v=FSzh981zcqQ",
-            "views": 68887318,
+            "views": 68909087,
             "subscribers": 6020000,
             "outlierScore": "11.4x"
           },
           {
             "title": "Mr Beast's Last YouTube Video",
             "url": "https://www.youtube.com/watch?v=Kgr3FOzQokw",
-            "views": 32148814,
+            "views": 32150646,
             "subscribers": 3170000,
             "outlierScore": "10.1x"
           },
           {
             "title": "Snow Carrot | Minuscule | 20' Compilation",
             "url": "https://www.youtube.com/watch?v=2lRrvkkZYdE",
-            "views": 13855623,
+            "views": 13931549,
             "subscribers": 1880000,
             "outlierScore": "7.4x"
           },
           {
-            "title": "Chinese Military Dance x Rumi | Kpop Demon Hunters Animation. #kpdh #kpopdemonhunters #animation",
-            "url": "https://www.youtube.com/watch?v=NSdwi74Gc0g",
-            "views": 3631850,
-            "subscribers": 621000,
-            "outlierScore": "5.8x"
+            "title": "Banana - Animated Short Film by GULU #banana #animation #cartoon",
+            "url": "https://www.youtube.com/watch?v=jrANEMUx0Ms",
+            "views": 604284,
+            "subscribers": 85900,
+            "outlierScore": "7x"
           },
           {
-            "title": "18 TRUE SCARY HORROR STORIES ANIMATED COMPILATION",
-            "url": "https://www.youtube.com/watch?v=cErjQYqOEnw",
-            "views": 7890499,
-            "subscribers": 1720000,
-            "outlierScore": "4.6x"
+            "title": "Dudi Dudi Dam Dam Dance | Dodi Dodi Dum Dum Kids Dance | Duty Duty Dam Dam | Kids & Babies Rhymes",
+            "url": "https://www.youtube.com/watch?v=cLJaHDSIraE",
+            "views": 1731562,
+            "subscribers": 280000,
+            "outlierScore": "6.2x"
           }
         ]
       }
@@ -325,23 +346,30 @@
         "topQueryChecked": "gameplay walkthrough",
         "outlierVideos": [
           {
-            "title": "INDIANA JONES AND THE GREAT CIRCLE Gameplay Walkthrough FULL GAME [4K 60FPS] - No Commentary",
-            "url": "https://www.youtube.com/watch?v=H_Dwmgfe7Ms",
-            "views": 70308,
-            "subscribers": 11600,
-            "outlierScore": "6.1x"
+            "title": "Outriders | FULL GAME Walkthrough Gameplay No Commentary | 4K",
+            "url": "https://www.youtube.com/watch?v=RP0iHMSOWNg",
+            "views": 124835,
+            "subscribers": 1360,
+            "outlierScore": "91.8x"
           },
           {
-            "title": "MR BRUNO'S CAMP ESCAPE Obby Roblox! Gameplay Walkthrough NoDeath Speedrun 2K 60FPS #roblox #bruno",
-            "url": "https://www.youtube.com/watch?v=n5akGg_-fBs",
-            "views": 62451,
-            "subscribers": 18300,
-            "outlierScore": "3.4x"
+            "title": "ECHOES OF THE END Gameplay Walkthrough FULL GAME [4K 60FPS] - No Commentary",
+            "url": "https://www.youtube.com/watch?v=5bqZqEe0AIA",
+            "views": 99048,
+            "subscribers": 11700,
+            "outlierScore": "8.5x"
+          },
+          {
+            "title": "INDIANA JONES AND THE GREAT CIRCLE Gameplay Walkthrough FULL GAME [4K 60FPS] - No Commentary",
+            "url": "https://www.youtube.com/watch?v=H_Dwmgfe7Ms",
+            "views": 72566,
+            "subscribers": 11700,
+            "outlierScore": "6.2x"
           },
           {
             "title": "GTA 6 Gameplay Walkthrough Part 1 FULL GAME [4K PS5 PRO] - No Commentary",
             "url": "https://www.youtube.com/watch?v=YDNs_sPEcJc",
-            "views": 14436382,
+            "views": 14450659,
             "subscribers": 4880000,
             "outlierScore": "3x"
           }
@@ -355,83 +383,83 @@
           "diy tutorial - proper r134a a/c charge & diagnostics",
           "diy tutorial guy",
           "diy tutorial music",
-          "diy tutorial squishy",
           "diy tutorial paper",
+          "diy tutorial squishy",
           "diy tutorial background music",
           "diy tutorial bracelet with pearls and crystals",
-          "diy tutorial how to make crochet baby shoes",
-          "diy tutorial butter squishy"
+          "diy tutorials home decor",
+          "diy tutorial macrame wall hanging boho for beginners"
         ],
         "topQueryChecked": "diy tutorial",
         "outlierVideos": [
           {
             "title": "I Made a MINI PARACHUTE… AND IT ACTUALLY WORKS! 🪂🤯 #shorts",
             "url": "https://www.youtube.com/watch?v=hO3ol3wnP2Q",
-            "views": 122877703,
-            "subscribers": 115000,
-            "outlierScore": "1068.5x"
+            "views": 126111801,
+            "subscribers": 117000,
+            "outlierScore": "1077.9x"
           },
           {
             "title": "🫧 DIY Sticky Squishy! 💦 How to Make Cute Satisfying Squishy✨#DIY #Squishy #DIYCrafts #PaperSquishy",
             "url": "https://www.youtube.com/watch?v=s3klDKQnVtg",
-            "views": 24585444,
-            "subscribers": 76700,
-            "outlierScore": "320.5x"
+            "views": 24786623,
+            "subscribers": 77100,
+            "outlierScore": "321.5x"
           },
           {
             "title": "#diy cardboard ragdoll tutorial 💖✨ #paperdoll #tutorial #rugdoll #craft #fy #trend",
             "url": "https://www.youtube.com/watch?v=W5A0T7ea-mg",
-            "views": 1927481,
+            "views": 1931826,
             "subscribers": 10600,
-            "outlierScore": "181.8x"
+            "outlierScore": "182.2x"
           },
           {
             "title": "DIY cute tape squishy 🧊 #shorts #youtubeshorts #art #craft",
             "url": "https://www.youtube.com/watch?v=kH5QNblbux4",
-            "views": 32639077,
-            "subscribers": 241000,
-            "outlierScore": "135.4x"
-          },
-          {
-            "title": "DIY 3D Christmas Tree from Paper 🎄✨ #diy #shorts #christmas #papercraft",
-            "url": "https://www.youtube.com/watch?v=IEkS21MEs1k",
-            "views": 9189450,
-            "subscribers": 80600,
-            "outlierScore": "114x"
+            "views": 32660480,
+            "subscribers": 242000,
+            "outlierScore": "135x"
           },
           {
             "title": "DIY Crunchy Squishy #diysquishy #papercraft #art #squishy #shorts #trending #craft",
             "url": "https://www.youtube.com/watch?v=3WBzmtGNQ4I",
-            "views": 3469384,
+            "views": 3502037,
             "subscribers": 103000,
-            "outlierScore": "33.7x"
+            "outlierScore": "34x"
           },
           {
             "title": "Paper stars with 6”x6” paper beautiful for Christmas decorations #papercrafting #diychristmas #craft",
             "url": "https://www.youtube.com/watch?v=fgNl4MMqptI",
-            "views": 473070,
-            "subscribers": 17800,
-            "outlierScore": "26.6x"
+            "views": 473975,
+            "subscribers": 17900,
+            "outlierScore": "26.5x"
           },
           {
             "title": "Easy Paracord bracelet design #shorts #shortsfeed #diy #howto #style #design #paracord #tutorial",
             "url": "https://www.youtube.com/watch?v=I57S1hcKEb4",
-            "views": 1689355,
+            "views": 1695781,
             "subscribers": 107000,
             "outlierScore": "15.8x"
           },
           {
             "title": "DIY easy illusion art / Glitch art tutorial / Try this when you’re bored 📝✂️",
             "url": "https://www.youtube.com/watch?v=_iqJvMVUO7Y",
-            "views": 10822209,
-            "subscribers": 1750000,
+            "views": 10830408,
+            "subscribers": 1760000,
             "outlierScore": "6.2x"
+          },
+          {
+            "title": "alternative DIY tutorial for beginners ☆🏴‍☠️ #alt #DIY #alternativefashion #tutorial #outfitideas ☆",
+            "url": "https://www.youtube.com/watch?v=GCOoaWFoV2Q",
+            "views": 820688,
+            "subscribers": 137000,
+            "outlierScore": "6x"
           },
           {
             "title": "Try this when you’re bored ⭐️ DIY fish squishy tutorial",
             "url": "https://www.youtube.com/watch?v=qxyAI_SkkNE",
-            "views": 8384495,
-            "subscribers": 1750000,
+            "views": 8388962,
+            "subscribers": 1760000,
             "outlierScore": "4.8x"
           }
         ]
@@ -456,44 +484,51 @@
           {
             "title": "[FREE] Rema x Afro Rnb x Dancehall Type Beat ~ \"Love In Motion\"",
             "url": "https://www.youtube.com/watch?v=zYaG_w57onU",
-            "views": 94878,
-            "subscribers": 1200,
-            "outlierScore": "79.1x"
+            "views": 96260,
+            "subscribers": 1210,
+            "outlierScore": "79.6x"
           },
           {
             "title": "[FREE] Rema x Afro Rnb Type Beat ~ Her Name",
             "url": "https://www.youtube.com/watch?v=BZmtlCzr-Ek",
-            "views": 1230614,
+            "views": 1233250,
             "subscribers": 21800,
-            "outlierScore": "56.5x"
+            "outlierScore": "56.6x"
           },
           {
             "title": "Afrobeat Type Beat 2026 - \"HEAD FIRST\" | Afrobeat Instrumental",
             "url": "https://www.youtube.com/watch?v=g07oJJdALAg",
-            "views": 2694935,
+            "views": 2699950,
             "subscribers": 157000,
             "outlierScore": "17.2x"
           },
           {
             "title": "Shallipopi x Naira Marley x ZerryDL Afrobeats Type Beats - 'RATATA' [SOLD]",
             "url": "https://www.youtube.com/watch?v=gGItRuVsjV0",
-            "views": 473591,
+            "views": 474073,
             "subscribers": 29600,
             "outlierScore": "16x"
           },
           {
             "title": "(FREE) Afrobeat Type Beat 2025 - \"Flow\"",
             "url": "https://www.youtube.com/watch?v=wDboRtQHwfo",
-            "views": 1089806,
+            "views": 1090292,
             "subscribers": 254000,
             "outlierScore": "4.3x"
           },
           {
+            "title": "Afrobeat Instrumental 2025 | Tems X Omah Lay X Rema Type Beat “INSIDE” |Emotional Afrobeat Type Beat",
+            "url": "https://www.youtube.com/watch?v=Q52rYwv1xOo",
+            "views": 264068,
+            "subscribers": 68400,
+            "outlierScore": "3.9x"
+          },
+          {
             "title": "[FREE] REMA x WIZKID TYPE BEAT ~ ''MOST WANTED'' | AFROBEAT",
             "url": "https://www.youtube.com/watch?v=asl1Aq9r1m8",
-            "views": 50124,
+            "views": 51723,
             "subscribers": 14500,
-            "outlierScore": "3.5x"
+            "outlierScore": "3.6x"
           }
         ]
       }
@@ -503,25 +538,17 @@
         "searchSuggestions": [
           "breaking news today",
           "breaking news today live",
-          "breaking news today live usa",
           "breaking news today now",
           "breaking news today fox",
           "breaking news today cnn",
           "breaking news today america",
-          "breaking news today live now",
           "breaking news today usa",
-          "breaking news today iran"
+          "breaking news today iran",
+          "breaking news today live now",
+          "breaking news today msnbc"
         ],
         "topQueryChecked": "breaking news today",
-        "outlierVideos": [
-          {
-            "title": "BREAKING NEWS: U.S. has launched attack against Cuba with \"precision strikes\"",
-            "url": "https://www.youtube.com/watch?v=U6KBXwDsOoo",
-            "views": 614899,
-            "subscribers": 53800,
-            "outlierScore": "11.4x"
-          }
-        ]
+        "outlierVideos": []
       }
     },
     "Nonprofits & Activism": {
@@ -538,30 +565,37 @@
           {
             "title": "The Spring - The charity: water story",
             "url": "https://www.youtube.com/watch?v=bdBG5VO01e0",
-            "views": 43883709,
+            "views": 43886180,
             "subscribers": 52100,
             "outlierScore": "842.3x"
           },
           {
             "title": "Unimaginable | charity: water",
             "url": "https://www.youtube.com/watch?v=aerMtvhwJiQ",
-            "views": 23779353,
+            "views": 23804600,
             "subscribers": 52100,
-            "outlierScore": "456.4x"
+            "outlierScore": "456.9x"
           },
           {
             "title": "The Journey of Your Donation | charity: water",
             "url": "https://www.youtube.com/watch?v=WTdPnJMOr7Y",
-            "views": 3195640,
+            "views": 3195668,
             "subscribers": 52100,
             "outlierScore": "61.3x"
           },
           {
             "title": "A Life Worthy - From LUKEWARM to ON FIRE - FULL DOCUMENTARY",
             "url": "https://www.youtube.com/watch?v=ZdgVlRkdu5I",
-            "views": 195398,
+            "views": 195535,
             "subscribers": 5480,
             "outlierScore": "35.7x"
+          },
+          {
+            "title": "Claire | The Documentary",
+            "url": "https://www.youtube.com/watch?v=jfqtOTwUcKE",
+            "views": 6375166,
+            "subscribers": 495000,
+            "outlierScore": "12.9x"
           }
         ]
       }
@@ -577,31 +611,31 @@
           "day in my life vlog black",
           "day in my life vlog aesthetic",
           "day in my life vlog no talking",
-          "day in my life vlog mom",
-          "day in my life vlog school"
+          "day in my life vlog school",
+          "day in my life vlog middle school"
         ],
         "topQueryChecked": "day in my life vlog",
         "outlierVideos": [
           {
             "title": "Day in my life vlog 😊 #yonna #fyp #dayinmylife #Vlog",
             "url": "https://www.youtube.com/watch?v=ljbqzxW6YxU",
-            "views": 1381764,
-            "subscribers": 7620,
-            "outlierScore": "181.3x"
+            "views": 1420351,
+            "subscribers": 7760,
+            "outlierScore": "183x"
           },
           {
             "title": "PRODUCTIVE DAYS IN MY LIFE ⭐️ weekly vlog, building my business, day trading + routines",
             "url": "https://www.youtube.com/watch?v=mJww5aMmiuE",
-            "views": 115803,
-            "subscribers": 13600,
+            "views": 117061,
+            "subscribers": 13800,
             "outlierScore": "8.5x"
           },
           {
-            "title": "Day in my life vlog as a junior in high school!! 🤍🫶🏻 *6am *homework *meetings *feeling sick 🤧 ",
-            "url": "https://www.youtube.com/watch?v=gG3QYCW8P6w",
-            "views": 34186,
-            "subscribers": 10800,
-            "outlierScore": "3.2x"
+            "title": "a day in my life 💌☕️📓#vlog #aesthetic #dayinmylife #minivlog #thatgirl #aesthetics #productivity",
+            "url": "https://www.youtube.com/watch?v=mZ_WLcJXGNc",
+            "views": 1609206,
+            "subscribers": 275000,
+            "outlierScore": "5.9x"
           }
         ]
       }
@@ -613,10 +647,10 @@
           "cute dogs and cats videos",
           "cute dogs and cats funny videos",
           "cute dogs and cats funny videos shorts",
-          "cute dogs and cats shorts",
-          "cute dogs and cats together",
           "cute dogs and cats and babies",
+          "cute dogs and cats shorts",
           "cute dogs and cats compilation",
+          "cute dogs and cats together",
           "cute dogs and cats funny",
           "cute dogs and cats playing"
         ],
@@ -625,65 +659,65 @@
           {
             "title": "Viral Dogs and cats Dance 🐕🐈 #cat #dog #puppy #dogdance #puppydance #catdance #funny #animalsfail",
             "url": "https://www.youtube.com/watch?v=Ihc_c4y2Nro",
-            "views": 21171639,
+            "views": 21237739,
             "subscribers": 17700,
-            "outlierScore": "1196.1x"
+            "outlierScore": "1199.9x"
           },
           {
             "title": "Max! What have you done? #cute #funny #pets #dog #cat #cat #funny #cute #animals #cat #dog #Max #Mia",
             "url": "https://www.youtube.com/watch?v=6Zas6BBFk7w",
-            "views": 153607785,
+            "views": 153639696,
             "subscribers": 132000,
-            "outlierScore": "1163.7x"
+            "outlierScore": "1163.9x"
           },
           {
-            "title": "Try not to laugh 😂 Ultimate Funny Cats and Dogs 2026 🐱🐶 #15",
-            "url": "https://www.youtube.com/watch?v=f2ee9ynLRa8",
-            "views": 7403662,
-            "subscribers": 17200,
-            "outlierScore": "430.4x"
+            "title": "Try Not To Laugh: Impossible Cat & Dog Moments! 🐾 🐈🤣#Shorts #funny #cats#dog #cute",
+            "url": "https://www.youtube.com/watch?v=O9KiCu1MRLQ",
+            "views": 10640958,
+            "subscribers": 25500,
+            "outlierScore": "417.3x"
           },
           {
             "title": "My Dog Has a Pure Heart 🥺 #shorts #dog",
             "url": "https://www.youtube.com/watch?v=9biWC3pKzE0",
-            "views": 234287779,
+            "views": 234332515,
             "subscribers": 2880000,
-            "outlierScore": "81.3x"
+            "outlierScore": "81.4x"
           },
           {
             "title": "Try Not To Laugh 🤣 Best Funny Cats and Dogs Videos 2026 😺🐶 #47",
             "url": "https://www.youtube.com/watch?v=ZZvL5mt0wHM",
-            "views": 834603,
+            "views": 842392,
             "subscribers": 17200,
-            "outlierScore": "48.5x"
+            "outlierScore": "49x"
           },
           {
             "title": "You Can’t Stop Laughing At These Pets 🤣 | Funniest Cats & Dogs 2025",
             "url": "https://www.youtube.com/watch?v=VxuOPkDYVac",
-            "views": 7794647,
+            "views": 7800146,
             "subscribers": 230000,
             "outlierScore": "33.9x"
           },
           {
             "title": "LOL, When You Have A NaugHty FFriend! Funny Cats & Dogs Videos 😺🐶😂😂 -EPS776  #cuteanimalshare",
             "url": "https://www.youtube.com/watch?v=7SkAtkiHZng",
-            "views": 27702914,
+            "views": 27703029,
             "subscribers": 1140000,
             "outlierScore": "24.3x"
           },
           {
             "title": "Try Not To Laugh 🤣 Best Funny Cats and Dogs Videos 2026 😺🐶 #43",
             "url": "https://www.youtube.com/watch?v=M2WiR7LrB-U",
-            "views": 219010,
+            "views": 222013,
             "subscribers": 17200,
-            "outlierScore": "12.7x"
+            "outlierScore": "12.9x"
           },
           {
-            "title": "When Big Dogs Fall In Love With Kittens!",
-            "url": "https://www.youtube.com/watch?v=rkk1vfh2l_M",
-            "views": 974929,
-            "subscribers": 151000,
-            "outlierScore": "6.5x"
+            "title": "How WOULD You RATE this DOG 😱 | Wholesome Animals",
+            "url": "https://www.youtube.com/watch?v=EOV3UXvevZY",
+            "views": 22135898,
+            "subscribers": 2070000,
+            "outlierScore": "10.7x"
           }
         ]
       }
@@ -692,37 +726,37 @@
       "ai tools": {
         "searchSuggestions": [
           "ai tools",
-          "ai tools for business",
           "ai tools 2026",
+          "ai tools for business",
           "ai tools tutorial",
           "ai tools to make money",
           "ai tools for students",
-          "ai tools for small business",
-          "ai tools for productivity",
           "ai tools for content creation",
-          "ai tools explained"
+          "ai tools for beginners",
+          "ai tools for productivity",
+          "ai tools for content creators"
         ],
         "topQueryChecked": "ai tools",
         "outlierVideos": [
           {
             "title": "Top 5 Free AI Tools for Stunning Posters & Banners in 2025! #ai",
             "url": "https://www.youtube.com/watch?v=cOJqZLBpbJI",
-            "views": 348501,
+            "views": 349553,
             "subscribers": 414,
-            "outlierScore": "841.8x"
+            "outlierScore": "844.3x"
           },
           {
             "title": "The Best AI Apps 2026 🤖",
             "url": "https://www.youtube.com/watch?v=yyzMAz5xiUk",
-            "views": 139585,
+            "views": 142850,
             "subscribers": 2600,
-            "outlierScore": "53.7x"
+            "outlierScore": "54.9x"
           },
           {
             "title": "4 FREE Open Source AI Tools That Replace Your Paid AI Stack (No Coding)",
             "url": "https://www.youtube.com/watch?v=pAov09lgq3Y",
-            "views": 269212,
-            "subscribers": 49300,
+            "views": 270349,
+            "subscribers": 49500,
             "outlierScore": "5.5x"
           }
         ]
@@ -732,24 +766,24 @@
       "football highlights": {
         "searchSuggestions": [
           "football highlights",
-          "football highlights today",
           "football highlights nfl",
-          "football highlights with music",
+          "football highlights today",
           "football highlights college",
+          "football highlights with music",
           "football highlights 2026",
-          "football highlights today nfl",
+          "football highlights week 16",
           "football highlights high school",
           "football highlights hits",
-          "football highlights 49ers"
+          "football highlights premier league"
         ],
         "topQueryChecked": "football highlights",
         "outlierVideos": [
           {
             "title": "No. 5 Texas Longhorns vs. No. 12 Boise State Broncos | Game Highlights | 2026 SEC Football",
             "url": "https://www.youtube.com/watch?v=Oi5EDugv-CE",
-            "views": 230297,
+            "views": 418561,
             "subscribers": 73000,
-            "outlierScore": "3.2x"
+            "outlierScore": "5.7x"
           }
         ]
       }
@@ -759,37 +793,23 @@
         "searchSuggestions": [
           "travel vlog",
           "travel vlog usa",
+          "travel vlogger",
           "travel vlog italy",
           "travel vlog japan",
-          "travel vlogger",
-          "travel vlog couple",
           "travel vlog india",
-          "travel vlog europe",
-          "travel vlog aesthetic",
-          "travel vlog paris"
+          "travel vlog airport",
+          "travel vlog china",
+          "travel vlog paris",
+          "travel vlog aesthetic"
         ],
         "topQueryChecked": "travel vlog",
         "outlierVideos": [
           {
-            "title": "4 Days in Tokyo! (Japan Travel Vlog)",
-            "url": "https://www.youtube.com/watch?v=_La2NI95ux0",
-            "views": 44052,
-            "subscribers": 5760,
-            "outlierScore": "7.6x"
-          },
-          {
-            "title": "First Class on Japan’s Fastest Underwater Shinkansen Bullet Train (Travel Vlog)",
-            "url": "https://www.youtube.com/watch?v=AEYTEs_ZtJo",
-            "views": 869068,
-            "subscribers": 154000,
-            "outlierScore": "5.6x"
-          },
-          {
-            "title": "5 days exploring Almaty, Kazakhstan 🇰🇿 | beautiful nature & city life",
-            "url": "https://www.youtube.com/watch?v=4dcCgCydD1g",
-            "views": 155502,
-            "subscribers": 35600,
-            "outlierScore": "4.4x"
+            "title": "I Tried an ADULTS ONLY Cruise At 20… Bad Idea?!",
+            "url": "https://www.youtube.com/watch?v=IHovnTWJfSQ",
+            "views": 3466288,
+            "subscribers": 26100,
+            "outlierScore": "132.8x"
           }
         ]
       }
